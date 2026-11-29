@@ -233,14 +233,25 @@
         {% endif %}
       {% endif %}
       {% if entry.certificate %}
-        <a
-          href="{{ entry.certificate | prepend: '/assets/pdf/' | relative_url }}"
-          class="btn btn-sm z-depth-0"
-          role="button"
-          target="_blank"
-          rel="noopener"
-          >Award</a
-        >
+        {% if entry.certificate contains '://' %}
+          <a
+            href="{{ entry.certificate }}"
+            class="btn btn-sm z-depth-0"
+            role="button"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Award</a
+          >
+        {% else %}
+          <a
+            href="{{ entry.certificate | prepend: '/assets/pdf/' | relative_url }}"
+            class="btn btn-sm z-depth-0"
+            role="button"
+            target="_blank"
+            rel="noopener"
+            >Award</a
+          >
+        {% endif %}
       {% endif %}
       {% if entry.supp %}
         {% if entry.supp contains '://' %}
