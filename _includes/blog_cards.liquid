@@ -27,7 +27,7 @@
     >
       <div class="row align-items-center">
         {% if has_media %}
-          <div class="col-sm-3 mb-2 mb-sm-0 d-flex justify-content-sm-center">
+          <div class="col-12 col-sm-auto mb-2 mb-sm-0">
             <div class="blog-card-media z-depth-1 rounded">
               {% if post.thumbnail_video %}
                 <video
@@ -51,7 +51,7 @@
             </div>
           </div>
         {% endif %}
-        <div class="{% if has_media %}col-sm-9{% else %}col-12{% endif %}">
+        <div class="{% if has_media %}col-12 col-sm{% else %}col-12{% endif %}">
           <h3 class="blog-card-title">{{ post.title }}</h3>
           <p class="blog-card-date">
             {{ post.date | date: '%b %Y' }}
