@@ -14,7 +14,7 @@ The motorized active magnetic bearing (AMB) spindle in our 2025 JMST paper [1] e
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/posts/motor-amb-coupling/fig_spindle_2panel.png' | relative_url }}" alt="Cutaway render of the motorized AMB spindle (left) and labelled half-section with flux paths (right)" class="img-fluid rounded" style="width: 100%;" data-zoomable>
-  <figcaption class="caption"><em>Fig. 1. Left: COMSOL rendering of a cutaway view of the motorized AMB spindle. Right: half-section view with the bias and control flux paths, reproduced from [1], © The Korean Society of Mechanical Engineers and Springer-Verlag GmbH Germany, part of Springer Nature 2025.</em></figcaption>
+  <figcaption class="caption"><em>Fig. 1. Left: COMSOL rendering of a cutaway view of the motorized AMB spindle. Right: Half-section view with the bias and control flux paths, reproduced from [1], © The Korean Society of Mechanical Engineers and Springer-Verlag GmbH Germany, part of Springer Nature 2025.</em></figcaption>
 </figure>
 
 ## Setup
@@ -35,12 +35,12 @@ With motor turned on, a two-pole flux pattern can be seen in Fig. 3 which rotate
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/posts/motor-amb-coupling/fig_crosssection.png' | relative_url }}" alt="Cross-section through the spindle axis, motor off and at rated current" class="img-fluid rounded" style="width: min(560px, 100%);" data-zoomable>
-  <figcaption class="caption"><em>Fig. 2. Flux density norm on a plane through the spindle axis. Top: AMB bias magnets only. Bottom: motor at rated current.</em></figcaption>
+  <figcaption class="caption"><em>Fig. 2. Flux density norm on a plane through the spindle axis. Top: AMB bias magnets only. Bottom: Motor at rated current.</em></figcaption>
 </figure>
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/posts/motor-amb-coupling/fig_planes.png' | relative_url }}" alt="End-disc plane and motor mid-plane, motor off and at rated current" class="img-fluid rounded" style="width: min(595px, 100%);" data-zoomable>
-  <figcaption class="caption"><em>Fig. 3. Flux density norm plotted on cross-sections at the motor mid-plane (top) and the mid of axial bearing end disc (bottom). Motor turned off (left) and motor operated at rated current (right).</em></figcaption>
+  <figcaption class="caption"><em>Fig. 3. Flux density norm plotted on cross-sections. Top: Motor mid-plane. Bottom: Mid of axial bearing end disc. Left: Motor turned off. Right: Motor operated at rated current.</em></figcaption>
 </figure>
 
 ## Result 1: Insignificant couplings
