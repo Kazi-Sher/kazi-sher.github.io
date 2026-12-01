@@ -198,6 +198,10 @@ ul.task-list input[type="checkbox"] {
 .profile {
   width: 100%;
 
+  figure {
+    margin-bottom: 0;
+  }
+
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
@@ -260,6 +264,7 @@ ul.task-list input[type="checkbox"] {
 @media (min-width: 576px) {
   .profile {
     width: 24%;
+    max-width: 195px;
 
     .address {
       p {

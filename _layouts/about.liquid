@@ -42,23 +42,19 @@ layout: default
 
     <!-- Blog: image + short description per post, links to the post page; hidden while there are no posts -->
     {% if page.latest_posts and page.latest_posts.enabled and site.posts.size > 0 %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Blog</a>
-      </h2>
+      <h2 class="mt-2">Notes</h2>
       {% include blog_cards.liquid %}
     {% endif %}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
-      </h2>
+      <h2 class="mt-4">News</h2>
       {% include news.liquid limit=true %}
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>Publications</h2>
+      <h2 class="mt-4">Publications</h2>
       {% include selected_papers.liquid %}
     {% endif %}
 

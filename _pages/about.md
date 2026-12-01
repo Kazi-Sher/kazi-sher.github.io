@@ -19,8 +19,8 @@ announcements:
 
 latest_posts:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 2 # number of blog cards on the homepage (image + short description each)
+  scrollable: false
+  limit: # leave blank to list posts directly on the homepage
 ---
 
 I work with magnetic levitation, control systems, and rotordynamics, building rotating machinery, embedded controllers, and open-source computational tools for modeling, optimization, and validation.

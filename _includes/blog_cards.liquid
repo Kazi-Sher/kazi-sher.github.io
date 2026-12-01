@@ -1,40 +1,78 @@
 {% comment %}
-  Homepage blog teaser: one row per post = thumbnail + title + date + short description.
-  The whole row links to the post page. Limit comes from page.latest_posts.limit in _pages/about.md.
+  Homepage blog entries: one row per entry = square thumbnail/video (inside col-sm-3, matching Publications) + title + date + short description.
+  Supports post.thumbnail (image/GIF), post.thumbnail_video (muted looping MP4), and post.redirect (external link such as GitHub).
 {% endcomment %}
-{% assign blog_limit = page.latest_posts.limit | default: 2 %}
+{% if page.latest_posts.limit %}
+  {% assign blog_limit = page.latest_posts.limit %}
+{% else %}
+  {% assign blog_limit = site.posts.size %}
+{% endif %}
 <div class="blog-cards">
   {% for post in site.posts limit: blog_limit %}
-    <a class="blog-card" href="{{ post.url | relative_url }}">
+    {% assign has_media = false %}
+    {% if post.thumbnail or post.thumbnail_video %}
+      {% assign has_media = true %}
+    {% endif %}
+    {% if post.redirect %}
+      {% assign card_href = post.redirect %}
+      {% assign is_external = true %}
+    {% else %}
+      {% assign card_href = post.url | relative_url %}
+      {% assign is_external = false %}
+    {% endif %}
+    <a
+      class="blog-card"
+      href="{{ card_href }}"
+      {% if is_external %}target="_blank" rel="noopener noreferrer"{% endif %}
+    >
       <div class="row align-items-center">
-        {% if post.thumbnail %}
-          <div class="col-sm-4 mb-2 mb-sm-0">
-            <img
-              class="img-fluid rounded z-depth-1"
-              src="{{ post.thumbnail | relative_url }}"
-              alt="{{ post.title | escape }}"
-              loading="lazy"
-            >
+        {% if has_media %}
+          <div class="col-sm-3 mb-2 mb-sm-0 d-flex justify-content-sm-center">
+            <div class="blog-card-media z-depth-1 rounded">
+              {% if post.thumbnail_video %}
+                <video
+                  class="blog-card-video"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  {% if post.thumbnail_poster %}poster="{{ post.thumbnail_poster | relative_url }}"{% endif %}
+                >
+                  <source src="{{ post.thumbnail_video | relative_url }}" type="video/mp4">
+                </video>
+              {% else %}
+                <img
+                  class="blog-card-img{% if post.thumbnail_pad %} blog-card-img-pad{% endif %}"
+                  src="{{ post.thumbnail | relative_url }}"
+                  alt="{{ post.title | escape }}"
+                  loading="lazy"
+                >
+              {% endif %}
+            </div>
           </div>
         {% endif %}
-        <div class="{% if post.thumbnail %}col-sm-8{% else %}col-12{% endif %}">
+        <div class="{% if has_media %}col-sm-9{% else %}col-12{% endif %}">
           <h3 class="blog-card-title">{{ post.title }}</h3>
-          <p class="blog-card-date">{{ post.date | date: '%b %Y' }}</p>
+          <p class="blog-card-date">
+            {{ post.date | date: '%b %Y' }}
+            {% if post.external_label %}
+              &nbsp;&middot;&nbsp; {{ post.external_label }} &#8599;
+            {% elsif is_external %}
+              &nbsp;&middot;&nbsp; External &#8599;
+            {% endif %}
+          </p>
           <p class="blog-card-desc">{{ post.description }}</p>
         </div>
       </div>
     </a>
   {% endfor %}
-  {% if site.posts.size > blog_limit %}
-    <p class="text-right"><a href="{{ '/blog/' | relative_url }}">All posts &rarr;</a></p>
-  {% endif %}
 </div>
 
 <style>
   .blog-card {
     display: block;
     color: inherit;
-    padding: 0.75rem 0;
+    padding: 0.65rem 0;
   }
   .blog-card:hover {
     text-decoration: none;
@@ -43,14 +81,37 @@
   .blog-card:hover .blog-card-title {
     color: var(--global-theme-color);
   }
+  .blog-card-media {
+    width: 155px;
+    height: 155px;
+    max-width: 100%;
+    overflow: hidden;
+    background: #fff;
+  }
+  .blog-card-img,
+  .blog-card-video {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .blog-card-img {
+    object-fit: contain;
+  }
+  .blog-card-img-pad {
+    padding: 6px;
+  }
+  .blog-card-video {
+    object-fit: cover;
+  }
   .blog-card-title {
-    font-size: 1.15rem;
-    margin: 0 0 0.25rem 0;
+    font-size: 1.08rem;
+    font-weight: 600;
+    margin: 0 0 0.2rem 0;
   }
   .blog-card-date {
     font-size: 0.85rem;
     color: var(--global-text-color-light);
-    margin: 0 0 0.4rem 0;
+    margin: 0 0 0.35rem 0;
   }
   .blog-card-desc {
     margin: 0;
