@@ -35,4 +35,5 @@ Previously, I worked at <a href="https://www.giki.edu.pk" target="_blank" rel="n
   <a href="https://www.linkedin.com/in/kazisherahmed" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   <a href="https://orcid.org/0000-0001-8688-9637" target="_blank" rel="noopener noreferrer">ORCID</a>
   <a href="mailto:kazisherahmed@gmail.com">Email</a>
+  <a href="{{ site.data.socials.cv_pdf | relative_url }}" target="_blank" rel="noopener noreferrer">CV</a>
 </div>
