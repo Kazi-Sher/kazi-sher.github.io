@@ -9,7 +9,29 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "news-released-vibronrotor-an-open-source-finite-element-rotordynamic-code-for-flexible-rotor-bearing-systems",
+  },{id: "post-does-the-motor-disturb-the-magnetic-bearings-toward-prototyping-a-motorized-amb-spindle",
+        
+          title: "Does the motor disturb the magnetic bearings? Toward prototyping a motorized AMB spindle...",
+        
+        description: "A short follow-up to our JMST 2025 paper. Following the motor field around one full rotor revolution.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/motor-amb-coupling/";
+          
+        },
+      },{id: "post-dc-motor-control-test-rig-open-source-hardware-and-embedded-control-implementation",
+        
+          title: 'DC Motor Control Test Rig: Open-source hardware and embedded control implementation <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "A low-cost STM32 and Simulink experimental test rig implementing system identification, PI, pole-placement, LQR, and observer-based (Luenberger / Kalman–LQG) control on a geared DC motor.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://github.com/Kazi-Sher/DC-Motor-Control-Testrig", "_blank");
+          
+        },
+      },{id: "news-released-vibronrotor-an-open-source-finite-element-rotordynamic-code-for-flexible-rotor-bearing-systems",
           title: 'Released VibronRotor: An open-source finite-element rotordynamic code for flexible rotor-bearing systems',
           description: "",
           section: "News",},{id: "news-our-paper-vibronrotor-an-open-source-rotordynamic-code-development-and-benchmarking-was-published-in-measurement",
