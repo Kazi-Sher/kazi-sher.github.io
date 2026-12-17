@@ -45,9 +45,11 @@ h2 {
   font-weight: 400;
 }
 
-// News dates: Regular weight (not bold) so they read as secondary to the section heading
+// News dates: Regular weight (not bold) so they read as secondary to the section heading;
+// no left padding so they line up with the heading and the rest of the page
 .news th {
   font-weight: 400;
+  padding-left: 0;
 }
 
 table {
@@ -288,12 +290,12 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
-// Phones: photo above the name, capped at 60% width and centered so it doesn't fill the first screen
+// Phones: photo above the name, capped at 80% width and centered so it doesn't fill the first screen
 @media (max-width: 575.98px) {
   .profile.float-right,
   .profile.float-left {
     float: none !important;
-    width: 60%;
+    width: 80%;
     margin: 0 auto 1rem;
   }
 }
