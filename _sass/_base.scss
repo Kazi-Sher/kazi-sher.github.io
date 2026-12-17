@@ -24,6 +24,11 @@ hr {
 }
 
 // Lato Light text with dark-green title and section headings; links use the lighter theme green
+// Base size 17px (106.25% of the browser default) so Lato Light stays readable in News and Publications
+html {
+  font-size: 106.25%;
+}
+
 body {
   font-family: "Lato", sans-serif;
 }
