@@ -39,6 +39,12 @@ h2 {
   color: var(--global-heading-color);
 }
 
+// Homepage section headings (Notes, News, Publications): smaller and Regular weight, below the name in the hierarchy
+.section-heading {
+  font-size: 1.45rem;
+  font-weight: 400;
+}
+
 table {
   td,
   th {
@@ -278,9 +284,11 @@ ul.task-list input[type="checkbox"] {
 }
 
 @media (min-width: 576px) {
+  // Sized so the photo spans from the name down to the link row
   .profile {
     width: 24%;
-    max-width: 195px;
+    max-width: 254px;
+    margin-top: 8px;
 
     .address {
       p {
