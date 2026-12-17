@@ -45,6 +45,11 @@ h2 {
   font-weight: 400;
 }
 
+// News dates: Regular weight (not bold) so they read as secondary to the section heading
+.news th {
+  font-weight: 400;
+}
+
 table {
   td,
   th {
