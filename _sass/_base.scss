@@ -23,6 +23,17 @@ hr {
   border-top: 1px solid var(--global-divider-color);
 }
 
+// Lato Light text with dark-green title and section headings; links use the lighter theme green
+body {
+  font-family: "Lato", sans-serif;
+}
+
+h1.post-title,
+h1.post-title span,
+h2 {
+  color: var(--global-heading-color);
+}
+
 table {
   td,
   th {
