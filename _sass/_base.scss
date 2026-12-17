@@ -288,6 +288,16 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+// Phones: photo above the name, capped at 60% width and centered so it doesn't fill the first screen
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    width: 60%;
+    margin: 0 auto 1rem;
+  }
+}
+
 @media (min-width: 576px) {
   // Sized so the photo spans from the name down to the link row
   .profile {
