@@ -24,11 +24,6 @@ hr {
 }
 
 // Lato Light text with dark-green title and section headings; links use the lighter theme green
-// Base size 17px (106.25% of the browser default) so Lato Light stays readable in News and Publications
-html {
-  font-size: 106.25%;
-}
-
 body {
   font-family: "Lato", sans-serif;
 }
@@ -45,10 +40,10 @@ h2 {
   font-weight: 400;
 }
 
-// News dates: Regular weight (not bold) so they read as secondary to the section heading;
+// News dates: Light, like the news text, so they read as secondary to the section heading;
 // no left padding so they line up with the heading and the rest of the page
 .news th {
-  font-weight: 400;
+  font-weight: 300;
   padding-left: 0;
 }
 
@@ -304,7 +299,7 @@ ul.task-list input[type="checkbox"] {
   // Sized so the photo spans from the name down to the link row
   .profile {
     width: 24%;
-    max-width: 254px;
+    max-width: 242px;
     margin-top: 8px;
 
     .address {
