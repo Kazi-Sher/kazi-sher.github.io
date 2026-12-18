@@ -34,10 +34,16 @@ h2 {
   color: var(--global-heading-color);
 }
 
-// Homepage section headings (Notes, News, Publications): smaller and Regular weight, below the name in the hierarchy
+// Homepage section headings (Notes, News, Publications): smaller and Regular weight, below the name in the hierarchy.
+// Spacing: about 48px above each heading (mt-5 in about.liquid) and about 20px below it.
 .section-heading {
   font-size: 1.45rem;
   font-weight: 400;
+}
+
+// The publication list adds 2rem of top margin; reduce it under the homepage heading to match Notes and News
+.section-heading + .publications {
+  margin-top: 1.25rem;
 }
 
 // News dates: Light, like the news text, so they read as secondary to the section heading;

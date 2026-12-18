@@ -43,19 +43,19 @@ layout: default
 
     <!-- Blog: image + short description per post, links to the post page; hidden while there are no posts -->
     {% if page.latest_posts and page.latest_posts.enabled and site.posts.size > 0 %}
-      <h2 class="mt-4 section-heading">Notes</h2>
+      <h2 class="mt-5 section-heading">Notes</h2>
       {% include blog_cards.liquid %}
     {% endif %}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2 class="mt-4 section-heading">News</h2>
+      <h2 class="mt-5 section-heading">News</h2>
       {% include news.liquid limit=true %}
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2 class="mt-4 section-heading">Publications</h2>
+      <h2 class="mt-5 section-heading">Publications</h2>
       {% include selected_papers.liquid %}
     {% endif %}
 
